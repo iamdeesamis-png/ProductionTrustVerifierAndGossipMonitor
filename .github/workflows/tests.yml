@@ -1,0 +1,15 @@
+name: ProductionTrustVerifierAndGossipMonitor offline tests
+on:
+  workflow_dispatch:
+  push:
+  pull_request:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Compile standard-library package
+        run: python3 -m compileall -q ptvg tests
+      - name: Unit, integration, negative and fuzz tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Synthetic-only trust and gossip fixtures
+        run: python3 -m ptvg simulate-synthetic

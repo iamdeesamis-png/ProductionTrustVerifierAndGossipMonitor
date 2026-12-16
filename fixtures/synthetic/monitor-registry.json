@@ -1,0 +1,39 @@
+{
+  "minimum_distinct_control_domains": 2,
+  "minimum_distinct_infrastructures": 2,
+  "minimum_distinct_operators": 2,
+  "monitors": [
+    {
+      "control_domain": "control-1",
+      "infrastructure_id": "infrastructure-1",
+      "key_fingerprint": "28673c81260c48b07b927d8f05d38e3e253922da93b77a1961c21b3b60d65ddc",
+      "monitor_id": "monitor-1",
+      "operator_id": "operator-1",
+      "status": "ACTIVE",
+      "synthetic": true,
+      "trust_status": "VERIFIED"
+    },
+    {
+      "control_domain": "control-2",
+      "infrastructure_id": "infrastructure-2",
+      "key_fingerprint": "9d6f8ba4307d995ed006409afdd7a07021ce7e6b7f5e2a2cfd399d5d58f7c3bd",
+      "monitor_id": "monitor-2",
+      "operator_id": "operator-2",
+      "status": "ACTIVE",
+      "synthetic": true,
+      "trust_status": "VERIFIED"
+    },
+    {
+      "control_domain": "control-3",
+      "infrastructure_id": "infrastructure-3",
+      "key_fingerprint": "167983bec0510714f3d2276cf9e876678c6e7b289bee7da26a725d1f60e65533",
+      "monitor_id": "monitor-3",
+      "operator_id": "operator-3",
+      "status": "ACTIVE",
+      "synthetic": true,
+      "trust_status": "VERIFIED"
+    }
+  ],
+  "schema": "SyntheticMonitorRegistry/1",
+  "synthetic": true
+}

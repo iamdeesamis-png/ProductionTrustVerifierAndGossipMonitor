@@ -1,0 +1,53 @@
+{
+  "ECDSA-P256-SHA256": {
+    "envelope": {
+      "algorithm": "ECDSA-P256-SHA256",
+      "key_fingerprint": "46a15ccd3bf05b0dc2111026c9118e4b8db33ea0b3ab04a1b6c712c9ee7a669a",
+      "shape_note": "DER or fixed-width P-256 r,s",
+      "signature": "4b39daf363300f5e6afcf776194f00ebddf7d026437b2cc3d8110b5015e5b3a7",
+      "synthetic": true
+    },
+    "payload": {
+      "algorithm": "ECDSA-P256-SHA256",
+      "message": "synthetic test vector only"
+    },
+    "principal": {
+      "key_fingerprint": "46a15ccd3bf05b0dc2111026c9118e4b8db33ea0b3ab04a1b6c712c9ee7a669a",
+      "synthetic": true
+    }
+  },
+  "Ed25519": {
+    "envelope": {
+      "algorithm": "Ed25519",
+      "key_fingerprint": "c3167adf6e52a197129c19099e372d0394e21faef6971b32b7a0677245a1e961",
+      "shape_note": "64-byte signature; 32-byte public key",
+      "signature": "56d160a7a46fa57faf26d8b21e314143b9087119e887bf50d536ab90a14aa68e",
+      "synthetic": true
+    },
+    "payload": {
+      "algorithm": "Ed25519",
+      "message": "synthetic test vector only"
+    },
+    "principal": {
+      "key_fingerprint": "c3167adf6e52a197129c19099e372d0394e21faef6971b32b7a0677245a1e961",
+      "synthetic": true
+    }
+  },
+  "RSA-PSS-SHA256": {
+    "envelope": {
+      "algorithm": "RSA-PSS-SHA256",
+      "key_fingerprint": "6b04810246470999c09d533ddb518d3387e3101052ecb74c67962a6668973cab",
+      "shape_note": "modulus-width signature",
+      "signature": "cb17c5065e56e0de73a639be4b7cee736c0b47e5ed1111b60e154d5bec27bf6b",
+      "synthetic": true
+    },
+    "payload": {
+      "algorithm": "RSA-PSS-SHA256",
+      "message": "synthetic test vector only"
+    },
+    "principal": {
+      "key_fingerprint": "6b04810246470999c09d533ddb518d3387e3101052ecb74c67962a6668973cab",
+      "synthetic": true
+    }
+  }
+}

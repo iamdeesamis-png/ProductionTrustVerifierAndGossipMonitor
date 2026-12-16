@@ -1,0 +1,40 @@
+{
+  "observations": [
+    {
+      "checkpoint_digest": "6a45371bae7b3a824eea82d159abc4d56eb977754047083f8c5148c29ed3bf08",
+      "log_id": "synthetic-log",
+      "monitor_id": "monitor-1",
+      "observed_at": 1899999985,
+      "previous_root": "089efe06e2bac1de799d180f36db8dcbfd413ff9b9505cde716c5caa24b7f6a5",
+      "root_hash": "f6bc2ca4339a1fc898c86a4f6a00daaa4ac2369d290cc49b4182be91b1941e8b",
+      "sequence": 12,
+      "signature": {
+        "algorithm": "Ed25519",
+        "key_fingerprint": "28673c81260c48b07b927d8f05d38e3e253922da93b77a1961c21b3b60d65ddc",
+        "signature": "5cf859f02d17814f4ffce614d0f1f85e63567fc4fb1cbccae32b8ee7c83f6a32",
+        "synthetic": true
+      },
+      "source": "synthetic-independent-mirror",
+      "tree_id": "synthetic-tree",
+      "tree_size": 12
+    },
+    {
+      "checkpoint_digest": "6a45371bae7b3a824eea82d159abc4d56eb977754047083f8c5148c29ed3bf08",
+      "log_id": "synthetic-log",
+      "monitor_id": "monitor-2",
+      "observed_at": 1899999985,
+      "previous_root": "089efe06e2bac1de799d180f36db8dcbfd413ff9b9505cde716c5caa24b7f6a5",
+      "root_hash": "f6bc2ca4339a1fc898c86a4f6a00daaa4ac2369d290cc49b4182be91b1941e8b",
+      "sequence": 12,
+      "signature": {
+        "algorithm": "Ed25519",
+        "key_fingerprint": "9d6f8ba4307d995ed006409afdd7a07021ce7e6b7f5e2a2cfd399d5d58f7c3bd",
+        "signature": "7a03327690ce14cd18a0bd850018add62bea342d0984c99b33e49c469f071f9b",
+        "synthetic": true
+      },
+      "source": "synthetic-independent-mirror",
+      "tree_id": "synthetic-tree",
+      "tree_size": 12
+    }
+  ]
+}

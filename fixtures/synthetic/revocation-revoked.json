@@ -1,0 +1,9 @@
+{
+  "next_update": 1900000300,
+  "schema": "SyntheticOCSP/1",
+  "serial": "LEAF-01",
+  "signature_valid": true,
+  "status": "REVOKED",
+  "synthetic": true,
+  "this_update": 1899999970
+}

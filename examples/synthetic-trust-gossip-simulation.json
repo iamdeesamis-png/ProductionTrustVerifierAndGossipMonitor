@@ -1,0 +1,63 @@
+{
+  "schema": "SyntheticProductionTrustVerification/1",
+  "synthetic_only": true,
+  "algorithm_vectors": {
+    "ECDSA-P256-SHA256": {
+      "status": "PASS_SYNTHETIC_ONLY",
+      "production": false,
+      "algorithm_shape": "DER or fixed-width P-256 r,s; 32-byte coordinate public key",
+      "reason": "Synthetic HMAC fixture only; does not implement or validate the named production algorithm."
+    },
+    "Ed25519": {
+      "status": "PASS_SYNTHETIC_ONLY",
+      "production": false,
+      "algorithm_shape": "64-byte signature; 32-byte public key",
+      "reason": "Synthetic HMAC fixture only; does not implement or validate the named production algorithm."
+    },
+    "RSA-PSS-SHA256": {
+      "status": "PASS_SYNTHETIC_ONLY",
+      "production": false,
+      "algorithm_shape": "modulus-width signature; RSA public modulus/exponent",
+      "reason": "Synthetic HMAC fixture only; does not implement or validate the named production algorithm."
+    }
+  },
+  "certificate_chain": {
+    "valid": true,
+    "status": "PASS_SYNTHETIC_ONLY",
+    "production_chain_verified": false,
+    "chain_length": 3,
+    "errors": []
+  },
+  "revocation": {
+    "valid": true,
+    "status": "PASS_SYNTHETIC_ONLY",
+    "production_revocation_verified": false,
+    "errors": []
+  },
+  "timestamp": {
+    "valid": true,
+    "status": "PASS_SYNTHETIC_ONLY",
+    "production_timestamp_verified": false,
+    "errors": []
+  },
+  "gossip": {
+    "valid": true,
+    "decision": "PASS_SYNTHETIC_ONLY",
+    "production_gossip_verified": false,
+    "accepted_observations": 2,
+    "distinct_operators": 2,
+    "distinct_infrastructures": 2,
+    "distinct_control_domains": 2,
+    "errors": []
+  },
+  "production_crypto_verified": false,
+  "production_certificate_chain_verified": false,
+  "production_revocation_verified": false,
+  "production_timestamp_verified": false,
+  "production_gossip_verified": false,
+  "execution": {
+    "deployment_permitted": false,
+    "deployment_executed": false,
+    "release_executed": false
+  }
+}

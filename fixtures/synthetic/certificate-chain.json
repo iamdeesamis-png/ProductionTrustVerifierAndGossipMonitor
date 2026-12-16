@@ -1,0 +1,95 @@
+{
+  "certificates": [
+    {
+      "extended_key_usage": [
+        "codeSigning"
+      ],
+      "is_ca": false,
+      "issuer": "CN=Repo31 Synthetic Intermediate",
+      "issuer_key_fingerprint": "21c6bf550f898728dabfd576c9898f18897e1f576233074938f3fdb84b0f2455",
+      "key_fingerprint": "a90fee88a0954a6a7576bc098565a04c39393527fbe66baf74279b040b0e848f",
+      "key_usage": [
+        "digitalSignature"
+      ],
+      "name_constraints": {},
+      "not_after": 1900080000,
+      "not_before": 1899992000,
+      "path_len": null,
+      "public_key_fingerprint": "a90fee88a0954a6a7576bc098565a04c39393527fbe66baf74279b040b0e848f",
+      "schema": "SyntheticCertificate/1",
+      "serial": "LEAF-01",
+      "signature_algorithm": "SYNTHETIC-HMAC-ONLY",
+      "subject": "CN=Repo31 Synthetic Leaf",
+      "synthetic": true,
+      "synthetic_signature": {
+        "key_fingerprint": "21c6bf550f898728dabfd576c9898f18897e1f576233074938f3fdb84b0f2455",
+        "signature": "fcae7d707fd69f57d9ad094cccf57572d4fdec380ee93daf5338c05244ec09d1",
+        "synthetic": true
+      }
+    },
+    {
+      "extended_key_usage": [],
+      "is_ca": true,
+      "issuer": "CN=Repo31 Synthetic Root",
+      "issuer_key_fingerprint": "b6b99efb6a5dd9ad9a7e2fc61537807fb95f487d470dd582882734977e082557",
+      "key_fingerprint": "21c6bf550f898728dabfd576c9898f18897e1f576233074938f3fdb84b0f2455",
+      "key_usage": [
+        "keyCertSign",
+        "cRLSign"
+      ],
+      "name_constraints": {
+        "excluded_subject_suffixes": [],
+        "permitted_subject_suffixes": [
+          "Synthetic Leaf"
+        ]
+      },
+      "not_after": 1900090000,
+      "not_before": 1899991000,
+      "path_len": 0,
+      "public_key_fingerprint": "21c6bf550f898728dabfd576c9898f18897e1f576233074938f3fdb84b0f2455",
+      "schema": "SyntheticCertificate/1",
+      "serial": "INT-01",
+      "signature_algorithm": "SYNTHETIC-HMAC-ONLY",
+      "subject": "CN=Repo31 Synthetic Intermediate",
+      "synthetic": true,
+      "synthetic_signature": {
+        "key_fingerprint": "b6b99efb6a5dd9ad9a7e2fc61537807fb95f487d470dd582882734977e082557",
+        "signature": "be766e4bda1cae5fa3362a66c9f746dbfe7037513b271752cfa41dd9b913a342",
+        "synthetic": true
+      }
+    },
+    {
+      "extended_key_usage": [],
+      "is_ca": true,
+      "issuer": "CN=Repo31 Synthetic Root",
+      "issuer_key_fingerprint": "b6b99efb6a5dd9ad9a7e2fc61537807fb95f487d470dd582882734977e082557",
+      "key_fingerprint": "b6b99efb6a5dd9ad9a7e2fc61537807fb95f487d470dd582882734977e082557",
+      "key_usage": [
+        "keyCertSign",
+        "cRLSign"
+      ],
+      "name_constraints": {
+        "excluded_subject_suffixes": [],
+        "permitted_subject_suffixes": [
+          "Synthetic Leaf"
+        ]
+      },
+      "not_after": 1900100000,
+      "not_before": 1899990000,
+      "path_len": 2,
+      "public_key_fingerprint": "b6b99efb6a5dd9ad9a7e2fc61537807fb95f487d470dd582882734977e082557",
+      "schema": "SyntheticCertificate/1",
+      "serial": "ROOT-01",
+      "signature_algorithm": "SYNTHETIC-HMAC-ONLY",
+      "subject": "CN=Repo31 Synthetic Root",
+      "synthetic": true,
+      "synthetic_signature": {
+        "key_fingerprint": "b6b99efb6a5dd9ad9a7e2fc61537807fb95f487d470dd582882734977e082557",
+        "signature": "1cd6e7488a3ca9aefcc3f5b0e5578e6def3934a15ef2143c9782dc3154d2f504",
+        "synthetic": true
+      }
+    }
+  ],
+  "schema": "SyntheticCertificateChain/1",
+  "synthetic": true
+}

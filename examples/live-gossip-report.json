@@ -1,0 +1,8 @@
+{
+  "accepted_observations": 0,
+  "decision": "NOT_VERIFIED",
+  "errors": [
+    "NO_PRODUCTION_MONITOR_REGISTRY_OR_OBSERVATIONS"
+  ],
+  "valid": false
+}

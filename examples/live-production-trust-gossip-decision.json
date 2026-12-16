@@ -1,0 +1,86 @@
+{
+  "schema": "ProductionTrustVerifierGossipLiveDecision/1",
+  "decision": "BLOCK",
+  "production_verifier": "NOT_VERIFIED",
+  "gossip_monitors": "NOT_VERIFIED",
+  "production_checkpoints": "NOT_VERIFIED",
+  "witness_identities": "NOT_VERIFIED",
+  "production_cosignatures": "NOT_VERIFIED",
+  "live_quorum": 0,
+  "readiness_level": "L0_BLOCKED",
+  "l3_status": "NOT_REACHED",
+  "upstream": {
+    "repo30_decision": "BLOCK",
+    "repo30_checkpoints": "NOT_VERIFIED",
+    "repo30_gossip": "NOT_VERIFIED",
+    "repo29_witness_status": "NOT_VERIFIED",
+    "repo29_quorum": 0,
+    "repo28_identity": "NOT_VERIFIED",
+    "trust_anchor_decision": "BLOCK"
+  },
+  "readiness_l3_evidence": {
+    "schema": "ReadinessL3TechnicalAssuranceEvidence/1",
+    "required": 7,
+    "verified": 0,
+    "gaps": [
+      {
+        "gap_id": "independent-witnesses",
+        "upstream_status": "OPEN",
+        "live_evidence": "MISSING",
+        "verified": false
+      },
+      {
+        "gap_id": "transparency-checkpoint",
+        "upstream_status": "OPEN",
+        "live_evidence": "MISSING",
+        "verified": false
+      },
+      {
+        "gap_id": "authenticated-attestation",
+        "upstream_status": "OPEN",
+        "live_evidence": "MISSING",
+        "verified": false
+      },
+      {
+        "gap_id": "signer-binding",
+        "upstream_status": "OPEN",
+        "live_evidence": "MISSING",
+        "verified": false
+      },
+      {
+        "gap_id": "dependency-policy",
+        "upstream_status": "OPEN",
+        "live_evidence": "MISSING",
+        "verified": false
+      },
+      {
+        "gap_id": "trust-anchors",
+        "upstream_status": "OPEN",
+        "live_evidence": "MISSING",
+        "verified": false
+      },
+      {
+        "gap_id": "production-identity",
+        "upstream_status": "OPEN",
+        "live_evidence": "MISSING",
+        "verified": false
+      }
+    ]
+  },
+  "blockers": [
+    "NO_PRODUCTION_ASYMMETRIC_VERIFIER_OR_PROVISIONED_TRUST_KEYS",
+    "NO_VERIFIED_PRODUCTION_CERTIFICATE_CHAIN",
+    "NO_FRESH_AUTHENTICATED_REVOCATION_STATUS",
+    "NO_AUTHENTICATED_PRODUCTION_TSA_TOKEN",
+    "NO_INDEPENDENT_PRODUCTION_GOSSIP_MONITORS",
+    "NO_PRODUCTION_SIGNED_TREE_HEADS_OR_CHECKPOINT_OBSERVATIONS",
+    "NO_PRODUCTION_WITNESS_QUORUM",
+    "READINESS_L0_BLOCKED",
+    "L3_NOT_REACHED"
+  ],
+  "execution": {
+    "deployment_permitted": false,
+    "deployment_executed": false,
+    "release_executed": false
+  }
+}
